@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Chapter & Co. — Books worth getting lost in</title>
+</head>
+<body data-page="home">
+  <!-- The header (menu, search, cart icon) is added by script.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div>
+          <p class="eyebrow">The Winter Edit, 2026</p>
+          <h1>Stories Worth Getting <em>Lost</em> In.</h1>
+          <p class="hero__text">Discover extraordinary books chosen by booksellers who read everything first — magical worlds, page-turning thrillers and stories that stay with you long after the last page.</p>
+          <div class="hero__buttons">
+            <a href="shop.html" class="btn">Explore Collection</a>
+            <a href="shop.html#bestsellers" class="btn btn--outline">Discover Bestsellers</a>
+          </div>
+          <div class="hero__facts">
+            <div><strong>Hand-picked</strong><span>by our booksellers</span></div>
+            <div><strong>Free delivery</strong><span>over EGP 1,500</span></div>
+            <div><strong>Cash on delivery</strong><span>all over Egypt</span></div>
+          </div>
+        </div>
+        <div class="shelf-scene" aria-hidden="true">
+          <div class="shelf-scene__arch"></div>
+          <div class="shelf-scene__shelf"></div>
+          <div class="shelf-book" id="hero-book-1"></div>
+          <div class="shelf-book" id="hero-book-2"></div>
+          <div class="shelf-book" id="hero-book-3"></div>
+          <a class="botm" id="book-of-month" href="#"></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED COLLECTIONS -->
+    <section class="section container">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">Featured collections</p><h2>Curated shelves for <em>every</em> kind of reader</h2></div>
+        <a href="shop.html" class="link">All books →</a>
+      </div>
+      <div class="collections" id="collections"></div>
+    </section>
+
+    <!-- BEST SELLERS -->
+    <section class="section bestsellers">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">Best sellers</p><h2>What everyone is reading this month</h2></div>
+          <div class="tabs" id="bestseller-tabs"></div>
+        </div>
+        <div class="grid" id="bestsellers"></div>
+        <p class="center"><a href="shop.html#bestsellers" class="btn btn--outline">See all best sellers</a></p>
+      </div>
+    </section>
+
+    <!-- NEW ARRIVALS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">New arrivals</p><h2>Fresh on our shelves</h2></div>
+          <div class="arrows">
+            <button id="arrivals-prev" aria-label="Previous">←</button>
+            <button id="arrivals-next" aria-label="Next">→</button>
+          </div>
+        </div>
+        <div class="arrivals" id="new-arrivals"></div>
+      </div>
+    </section>
+
+    <!-- SPECIAL COLLECTION BANNER -->
+    <section class="section edit">
+      <div class="container edit__inner">
+        <div class="reveal">
+          <p class="eyebrow">Special collection</p>
+          <h2>The Long Evenings <em>Edit</em></h2>
+          <p>Five books for long winter evenings, chosen by our booksellers — from Hogwarts to the faerie courts of Prythian.</p>
+          <div class="hero__buttons">
+            <a href="shop.html#fantasy" class="btn btn--gold">Shop the edit</a>
+            <a href="#about" class="btn btn--light">Meet the shop</a>
+          </div>
+        </div>
+        <div class="edit__books" id="edit-books"></div>
+      </div>
+    </section>
+
+    <!-- PLAY WITH US -->
+    <section class="quiz-teaser">
+      <div class="container quiz-teaser__inner">
+        <div class="reveal">
+          <p class="eyebrow">Play with us</p>
+          <h2>How well do you know your shelf?</h2>
+          <p>Take the Book Challenge — six quick questions, score 5 or more for 15% off — or open a secret gift box and see what is inside.</p>
+          <div class="hero__buttons" style="margin-top:0"><a href="challenge.html" class="btn">Play the Book Challenge</a><a href="gift.html" class="btn btn--outline">Open a Secret Gift</a></div>
+        </div>
+        <a href="challenge.html" class="mystery-row" id="quiz-books" aria-label="Play the Book Challenge"></a>
+      </div>
+    </section>
+
+    <!-- REVIEWS (sample reviews for this student project) -->
+    <section class="section container">
+      <div class="section-head reveal">
+        <div><p class="eyebrow">Reader notes</p><h2>Kind words from our readers</h2></div>
+        <p class="muted small">Sample reviews for this project</p>
+      </div>
+      <div class="reviews">
+        <figure class="review reveal">
+          <span class="review__mark">“</span>
+          <blockquote>The handwritten note inside my order was spot on. I finished the first Harry Potter in a week and ordered the next one straight away.</blockquote>
+          <footer><strong>Nada H.</strong> · Heliopolis</footer>
+        </figure>
+        <figure class="review reveal">
+          <span class="review__mark">“</span>
+          <blockquote>Beautifully wrapped, arrived in Alexandria in three days, and I paid cash at the door. It feels like a shop that actually reads.</blockquote>
+          <footer><strong>Karim S.</strong> · Alexandria</footer>
+        </figure>
+        <figure class="review reveal">
+          <span class="review__mark">“</span>
+          <blockquote>Their thriller shelf is thoughtfully chosen. I couldn’t put The Silent Patient down, and checkout was quick and easy.</blockquote>
+          <footer><strong>Mariam A.</strong> · Mansoura</footer>
+        </figure>
+      </div>
+      <div class="perks">
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></svg><span>Free delivery over EGP 1,500<small>All 27 governorates</small></span></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg><span>Cash on delivery<small>Or card and mobile wallet</small></span></div>
+        <div><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg><span>14-day returns<small>Changed your mind? No problem</small></span></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section container about" id="about">
+      <div class="reveal"><p class="eyebrow">About Chapter &amp; Co.</p><h2>A bookshop for people who <em>finish</em> books.</h2></div>
+      <div class="about__text reveal">
+        <p>Chapter &amp; Co. is a small, independent bookshop in Zamalek, Cairo. We stock fewer titles than the big stores on purpose: every book on our shelves has been read and loved by one of our booksellers.</p>
+        <p>We wrap every order by hand, tuck a recommendation inside, and deliver to all 27 governorates of Egypt.</p>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div class="container newsletter__inner">
+        <div><h2>Letters from the shop</h2><p>One email a month: new arrivals and bookseller picks. Unsubscribe anytime.</p></div>
+        <form id="newsletter" novalidate>
+          <div class="newsletter__row">
+            <input class="input" id="newsletter-email" type="email" placeholder="Your email address" aria-label="Email address">
+            <button class="btn" type="submit">Subscribe</button>
+          </div>
+          <p class="form-msg" id="newsletter-msg"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- data.js holds the books, script.js makes the site work -->
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

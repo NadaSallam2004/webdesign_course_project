@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Book — Chapter & Co.</title>
+</head>
+<body data-page="book">
+  <!-- The header (menu, search, cart icon) is added by script.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <!-- book.html#palace-walk shows Palace Walk. script.js reads the part after # -->
+    <div class="container book-page" id="book"></div>
+    <section class="section related">
+      <div class="container">
+        <div class="section-head"><div><p class="eyebrow">You may also like</p><h2>Readers also loved</h2></div></div>
+        <div class="grid" id="related"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- data.js holds the books, script.js makes the site work -->
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

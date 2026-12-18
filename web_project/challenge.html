@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Book Challenge — Chapter & Co.</title>
+</head>
+<body data-page="quiz">
+  <!-- The header (menu, search, cart icon) is added by script.js -->
+  <div id="site-header"></div>
+
+  <main class="quiz">
+    <div class="container">
+      <!-- 1. Start screen -->
+      <div class="quiz__intro" id="quiz-intro">
+        <div>
+          <p class="eyebrow">A little game for readers</p>
+          <h1>Book <em>Challenge</em></h1>
+          <p>Six questions about the books on our shelves, with fifteen seconds for each. Get 5 or more right and you unlock <strong class="accent">15% off</strong> your order.</p>
+          <ul>
+            <li>Match books to their authors</li>
+            <li>Guess which shelf a book belongs on</li>
+            <li>Press 1–4 to answer, Enter for the next question</li>
+          </ul>
+          <button class="btn" id="quiz-start">Start the challenge →</button>
+          <p class="muted small" id="quiz-best" style="margin-top:14px"></p>
+        </div>
+        <div class="quiz__art" id="quiz-art" aria-hidden="true"></div>
+      </div>
+
+      <!-- 2. Question screen -->
+      <div class="quiz__play" id="quiz-play" hidden>
+        <div class="quiz__top"><span id="quiz-progress"></span><span id="quiz-score"></span></div>
+        <div class="quiz__dots" id="quiz-dots"></div>
+        <div class="timer"><div id="quiz-timer"></div></div>
+        <p class="quiz__seconds" id="quiz-seconds"></p>
+        <div class="quiz__question"><div id="quiz-cover"></div><h2 id="quiz-question"></h2></div>
+        <div class="options" id="quiz-options"></div>
+        <div class="feedback" id="quiz-feedback"></div>
+      </div>
+
+      <!-- 3. Result screen -->
+      <div class="quiz__end" id="quiz-end" hidden></div>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- data.js holds the books, script.js makes the site work -->
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

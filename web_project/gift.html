@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Secret Gift — Chapter & Co.</title>
+</head>
+<body data-page="gift">
+  <!-- The header (menu, search, cart icon) is added by script.js -->
+  <div id="site-header"></div>
+
+  <main class="quiz gift-page">
+    <div class="container" style="text-align:center">
+      <p class="eyebrow" style="justify-content:center">Play with us</p>
+      <h1 style="font-size:clamp(44px,6vw,80px)">Secret <em style="font-weight:400">Gift</em></h1>
+      <p class="muted" id="gift-hint" style="max-width:46ch;margin:18px auto 0;font-size:17px">Three boxes, one surprise for you. Pick a box to open it — every gift is a discount on your books.</p>
+
+      <!-- script.js draws the three boxes here -->
+      <div class="gifts" id="gifts"></div>
+
+      <!-- and shows the prize here after a box is opened -->
+      <div id="gift-result" style="max-width:440px;margin:0 auto"></div>
+
+      <p style="margin-top:32px"><a href="challenge.html" class="link">Or try the Book Challenge →</a></p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- data.js holds the books, script.js makes the site work -->
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

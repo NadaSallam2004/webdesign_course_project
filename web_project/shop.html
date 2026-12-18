@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Shop — Chapter & Co.</title>
+</head>
+<body data-page="shop">
+  <!-- The header (menu, search, cart icon) is added by script.js -->
+  <div id="site-header"></div>
+
+  <main>
+    <div class="container page-head">
+      <nav class="crumbs"><a href="index.html">Home</a> / <span>Shop</span></nav>
+      <div class="page-head__row">
+        <div><h1 id="shop-title">All Books</h1><p class="muted">The full catalogue, chosen one book at a time.</p></div>
+        <div class="search-box">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="shop-search" type="search" placeholder="Search title or author" aria-label="Search books">
+        </div>
+      </div>
+    </div>
+
+    <div class="container shop">
+      <!-- FILTERS -->
+      <form class="filters" id="filters">
+        <fieldset>
+          <legend>Category</legend>
+          <div id="filter-categories"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Price</legend>
+          <div class="range-row"><span>Up to</span><strong id="price-value">EGP 1,000</strong></div>
+          <input type="range" id="price-range" min="300" max="1000" step="50" value="1000" aria-label="Maximum price">
+          <label class="check"><input type="checkbox" id="on-sale"><span>On sale only</span></label>
+        </fieldset>
+        <fieldset>
+          <legend>Rating</legend>
+          <select id="min-rating" aria-label="Minimum rating">
+            <option value="0">Any rating</option>
+            <option value="4">4 stars and up</option>
+            <option value="4.5">4.5 stars and up</option>
+          </select>
+        </fieldset>
+        <fieldset>
+          <legend>More</legend>
+          <label class="check"><input type="checkbox" id="only-bestsellers"><span>Best sellers only</span></label>
+        </fieldset>
+        <button type="button" class="btn btn--outline btn--full" id="clear-filters">Clear filters</button>
+      </form>
+
+      <!-- RESULTS -->
+      <section>
+        <div class="toolbar">
+          <div style="display:flex;gap:12px;align-items:center">
+            <button class="btn btn--outline btn--small filters-toggle" id="filters-toggle">Filters</button>
+            <p class="muted" id="result-count"></p>
+          </div>
+          <select id="sort" aria-label="Sort books">
+            <option value="featured">Featured</option>
+            <option value="popular">Most popular</option>
+            <option value="price-low">Price: low to high</option>
+            <option value="price-high">Price: high to low</option>
+            <option value="rating">Highest rated</option>
+            <option value="title">Title A–Z</option>
+          </select>
+        </div>
+        <div class="grid" id="shop-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <!-- data.js holds the books, script.js makes the site work -->
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
