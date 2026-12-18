@@ -4,7 +4,6 @@
 
 The design is meant to look like a calm, high-end editorial shop: warm ivory pages, deep burgundy and muted gold, elegant serif headings, and real book covers.
 
-**Author:** Yousef Salah
 
 ![Chapter & Co. home page](screenshots/home.jpg)
 
